@@ -8,14 +8,13 @@ Ejercicio 15 — Actividad práctica colaborativa de Git y GitHub.
 
 ## Integrantes y roles
 
-| Integrante | Rol | Rama | Funcionalidad |
+| Integrante | Rol | Ramas | Funcionalidades |
 |---|---|---|---|
-| Matías Torres | Integrador y Dev 1 | `feature/interes-simple` | Interés simple |
-| Gabriela Ponce | Dev 2 | `feature/total-a-pagar` | Total a pagar |
-| Valentina Caballero | Dev 3 | `feature/cuota-mensual` | Cuota mensual |
-| Matías Torres | Dev 4 | `feature/comparar-plazos` | Comparación de cuotas por plazo |
+| Matías Torres | Integrador + Módulo 1 + Módulo 4 | `feature/interes-simple`, `feature/comparar-plazos` | Interés simple, Comparación 6/12/24 meses |
+| Gabriela Ponce | Módulo 2 | `feature/total-a-pagar` | Total a pagar |
+| Valentina Caballero | Módulo 3 | `feature/cuota-mensual` | Cuota mensual |
 
-El grupo está conformado por tres integrantes. Para cubrir las cuatro funcionalidades y los cuatro Pull Requests que exige el ejercicio, el Integrador asumió dos módulos.
+El grupo está conformado por tres integrantes. Para cubrir las cuatro funcionalidades y los cuatro Pull Requests que exige el ejercicio, el Integrador (Matías) asumió dos módulos.
 
 ## Funcionalidades
 
