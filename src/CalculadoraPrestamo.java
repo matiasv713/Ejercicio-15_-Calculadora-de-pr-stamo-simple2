@@ -57,8 +57,13 @@ public class CalculadoraPrestamo {
      * @return una cuota por cada plazo de PLAZOS_COMPARACION, en el mismo orden.
      */
     public static double[] compararCuotasPorPlazo(double prestamo, double tasaAnual, int meses) {
-        // TODO integrante 4: implementar la comparacion de cuotas.
-        return new double[PLAZOS_COMPARACION.length];
+        double interes = prestamo * (tasaAnual / 100.0) * (meses / 12.0);
+        double total = prestamo + interes;
+        double[] cuotas = new double[PLAZOS_COMPARACION.length];
+        for (int i = 0; i < PLAZOS_COMPARACION.length; i++) {
+            cuotas[i] = redondear(total / PLAZOS_COMPARACION[i]);
+        }
+        return cuotas;
     }
 
     /** Redondea a dos decimales, que es lo que se muestra en pantalla. */
