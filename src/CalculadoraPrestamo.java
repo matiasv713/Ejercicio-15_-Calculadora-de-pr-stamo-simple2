@@ -1,0 +1,68 @@
+/**
+ * Logica de la calculadora de prestamo.
+ *
+ * Cada metodo corresponde a un modulo del ejercicio y lo implementa un
+ * integrante distinto en su propia rama. El proyecto base llega a main con
+ * los cuerpos vacios: cada quien reemplaza unicamente el suyo.
+ *
+ * Formula comun (tasa anual prorrateada por meses):
+ *     interes = prestamo * (tasaAnual / 100) * (meses / 12)
+ */
+public class CalculadoraPrestamo {
+
+    /** Plazos que se comparan en el modulo 4. */
+    public static final int[] PLAZOS_COMPARACION = {6, 12, 24};
+
+    /**
+     * Modulo 1 - Interes simple.
+     * Rama: feature/interes-simple
+     * Responsable: Matias Torres
+     *
+     * @return el interes generado por el prestamo.
+     */
+    public static double calcularInteresSimple(double prestamo, double tasaAnual, int meses) {
+        // TODO integrante 1: implementar el interes simple.
+        return 0.0;
+    }
+
+    /**
+     * Modulo 2 - Total a pagar.
+     * Rama: feature/total-a-pagar
+     * Responsable: Gabriela Ponce
+     *
+     * @return el prestamo mas el interes generado.
+     */
+    public static double calcularTotalAPagar(double prestamo, double tasaAnual, int meses) {
+        // TODO integrante 2: implementar el total a pagar.
+        return 0.0;
+    }
+
+    /**
+     * Modulo 3 - Cuota mensual.
+     * Rama: feature/cuota-mensual
+     * Responsable: Valentina Caballero
+     *
+     * @return el valor aproximado de cada cuota mensual.
+     */
+    public static double calcularCuotaMensual(double prestamo, double tasaAnual, int meses) {
+        // TODO integrante 3: implementar la cuota mensual.
+        return 0.0;
+    }
+
+    /**
+     * Modulo 4 - Comparacion de cuotas por plazo.
+     * Rama: feature/comparar-plazos
+     * Responsable: Matias Torres
+     *
+     * @return una cuota por cada plazo de PLAZOS_COMPARACION, en el mismo orden.
+     */
+    public static double[] compararCuotasPorPlazo(double prestamo, double tasaAnual, int meses) {
+        // TODO integrante 4: implementar la comparacion de cuotas.
+        return new double[PLAZOS_COMPARACION.length];
+    }
+
+    /** Redondea a dos decimales, que es lo que se muestra en pantalla. */
+    public static double redondear(double valor) {
+        return Math.round(valor * 100.0) / 100.0;
+    }
+}

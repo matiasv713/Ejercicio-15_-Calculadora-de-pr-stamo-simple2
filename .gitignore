@@ -1,0 +1,33 @@
+# Bytecode de Java
+*.class
+
+# Empaquetados
+*.jar
+*.war
+*.ear
+
+# Salidas de compilación
+out/
+bin/
+target/
+build/
+dist/
+
+# Editores e IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y temporales
+*.log
+*.tmp
