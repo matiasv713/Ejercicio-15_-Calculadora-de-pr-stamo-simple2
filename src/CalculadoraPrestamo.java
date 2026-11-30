@@ -21,8 +21,8 @@ public class CalculadoraPrestamo {
      * @return el interes generado por el prestamo.
      */
     public static double calcularInteresSimple(double prestamo, double tasaAnual, int meses) {
-        // TODO integrante 1: implementar el interes simple.
-        return 0.0;
+        double interes = prestamo * (tasaAnual / 100.0) * (meses / 12.0);
+        return redondear(interes);
     }
 
     /**
