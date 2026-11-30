@@ -33,8 +33,7 @@ public class CalculadoraPrestamo {
      * @return el prestamo mas el interes generado.
      */
     public static double calcularTotalAPagar(double prestamo, double tasaAnual, int meses) {
-        // TODO integrante 2: implementar el total a pagar.
-        return 0.0;
+        double interes = prestamo * (tasaAnual / 100.0) * (meses / 12.0); return redondear(prestamo + interes);
     }
 
     /**
