@@ -43,10 +43,11 @@ public class CalculadoraPrestamo {
      *
      * @return el valor aproximado de cada cuota mensual.
      */
-    public static double calcularCuotaMensual(double prestamo, double tasaAnual, int meses) {
-        // TODO integrante 3: implementar la cuota mensual.
-        return 0.0;
-    }
+      public static double calcularCuotaMensual(double prestamo, double tasaAnual, int meses) {
+    double interes = prestamo * (tasaAnual / 100.0) * (meses / 12.0);
+    double total = prestamo + interes;
+    return redondear(total / meses);
+}
 
      /**
      * Modulo 4 - Comparacion de cuotas por plazo.
